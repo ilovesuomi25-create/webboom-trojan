@@ -1,2 +1,3 @@
-# webboom-trojan
-Beware the webboom "trojan". This type of malware will make your computer lag if not stopped. If not stopped at all, your computer might need a hard reboot. This malware will trigger a DoS attack, starting from your browser to your computer. You must install this file on the releases page. Go to your terminal and type pip install gtts tkinter. 
+# webboom
+Beware the webboom "trojan". This type of malware will make your computer lag if not stopped. If not stopped at all, your computer might need a hard reboot. This malware will trigger a DoS attack, starting from your browser to your computer. You must install this file on the releases page. Go to your terminal and type pip install gtts tkinter. Once
+you have installed that, you type "python speech.py" or "python3 speech.py" into your terminal. If you haven't installed python on your computer yet, type "pip install python"/"pip3 install python". If you are on a linux computer, type "sudo apt install python". Thank you for reading.
